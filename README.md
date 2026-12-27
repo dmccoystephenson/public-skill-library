@@ -27,6 +27,7 @@ projects. Read a skill before running it.
 | [`/claude-attribution-audit`](https://github.com/dmccoystephenson/claude-attribution-audit/blob/HEAD/claude-attribution-audit.md) | [dmccoystephenson/claude-attribution-audit](https://github.com/dmccoystephenson/claude-attribution-audit) | Finds GitHub posts made under your own account that Claude drafted but that lack an attribution sign-off, and revises them with confirmation. |
 | [`/gardener-attribution-audit`](https://github.com/dmccoystephenson/gardener-attribution-audit/blob/HEAD/gardener-attribution-audit.md) | [dmccoystephenson/gardener-attribution-audit](https://github.com/dmccoystephenson/gardener-attribution-audit) | Brings GitHub content that the gardener automation already posted in line with its passive-voice and attribution rules. |
 | [`/ports-and-adapters`](https://github.com/dmccoystephenson/ports-and-adapters/blob/HEAD/SKILL.md) | [dmccoystephenson/ports-and-adapters](https://github.com/dmccoystephenson/ports-and-adapters) | Refactors a subsystem in any language into a pure core plus ports and adapters (one file each), proven behaviour-preserving by parity and architecture tests. |
+| [`/tidy-first`](https://github.com/dmccoystephenson/tidy-first/blob/HEAD/SKILL.md) | [dmccoystephenson/tidy-first](https://github.com/dmccoystephenson/tidy-first) | Decides whether to tidy code before, after, later than or never for a change, then makes small structure-only tidyings and untangles mixed diffs. Based on Kent Beck's Tidy First?. |
 
 ### Minecraft
 
